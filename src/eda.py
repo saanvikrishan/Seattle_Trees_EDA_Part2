@@ -280,7 +280,6 @@ def add_housing_density(
     return result
 
 
-
 def main() -> None:
     """Run the complete EDA pipeline."""
     RAW.mkdir(parents=True, exist_ok=True)

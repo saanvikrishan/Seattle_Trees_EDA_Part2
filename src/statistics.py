@@ -221,4 +221,3 @@ def run_statistical_analysis(
     ]
 
     return pd.DataFrame(results), model
-
