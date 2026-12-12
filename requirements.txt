@@ -1,0 +1,9 @@
+geopandas
+matplotlib
+numpy
+pandas
+requests
+scipy
+statsmodels
+pytest
+flake8
